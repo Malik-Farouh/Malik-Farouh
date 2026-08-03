@@ -1,4 +1,4 @@
-# Hi, I'm Malik | Experimental Physicist
+# Malik Farouh | Experimental Physicist
 
 I am a physicist focused on quantum communication, quantum sensing, and quantum machine learning. Within the Mu2e experiment at Fermilab, I create machine learning classification frameworks designed to suppress background noise tracks and optimize quality signal track retention.
 
