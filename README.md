@@ -4,16 +4,16 @@ I am an experimental quantum physicist focused on building practical quantum dev
 
 # Experimental Quantum Research
 
-*   **[Quantum Transduction & 2D Materials | CUNY Advanced Science Research Center (2026 – Present)]
+*   ### Quantum Transduction & 2D Materials | CUNY Advanced Science Research Center (2026 – Present)
 	* Fabricate monolayer WSe₂ devices via mechanical exfoliation and probe GHz microwave modulation of exciton transport down to 13 K using time-resolved photoluminescence.
-*   **[NV-Center Quantum Sensing | Center for Discovery and Innovation, CUNY (2024)]
+*   ### NV-Center Quantum Sensing | Center for Discovery and Innovation, CUNY (2024)
 	* Engineered and aligned dual-galvo confocal optical paths integrated with an atomic force microscope (AFM) for nanoscale electromagnetic sensing.
 
 ## Research & Technical Publications
 
 *   **[Technical Note: TrkQual ANN-BDT Analysis](https://github.com)**
     *   *Published via HEPYorkCUNY Collaboration*
-    *   Coauthored research analyzing track quality discrimination power, bridging pre-existing Artificial Neural Network (ANN) modules with a Boosted Decision Tree (BDT) framework. The developed BDT architecture retains greater classification power, demonstrates faster training efficiency on unseen datasets, and exhibits enhanced robustness under hardware and parameter stress testing.
+    *   Coauthored research analyzing track quality discrimination power, bridging pre-existing Artificial Neural Network modules with a Boosted Decision Tree (BDT) framework. The developed BDT architecture retains greater classification power, demonstrates faster training efficiency on unseen datasets, and exhibits enhanced robustness under hardware and parameter stress testing.
 
 ## Collaboration Presentations and Technical Talks
 
