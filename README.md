@@ -1,6 +1,13 @@
 # Malik Farouh | Experimental Physicist
 
-I am a physicist focused on quantum communication, quantum sensing, and quantum machine learning. Within the Mu2e experiment at Fermilab, I create machine learning classification frameworks designed to suppress background noise tracks and optimize quality signal track retention.
+I am an experimental quantum physicist focused on building practical quantum devices for quantum information processing, communication, and sensing. Currently, I fabricate 2D van der Waals heterostructure devices and characterize microwave-to-optical quantum transduction at the CUNY Advanced Science Research Center. Previously, within the Mu2e experiment at Fermilab, I created machine learning classification frameworks designed to suppress background noise tracks and optimize quality signal track retention.
+
+# Experimental Quantum Research
+
+*   ** Quantum Transduction & 2D Materials | CUNY Advanced Science Research Center (2026 – Present)
+	* Fabricate monolayer WSe₂ devices via mechanical exfoliation and probe GHz microwave modulation of exciton transport down to 13 K using time-resolved photoluminescence.
+*   ** NV-Center Quantum Sensing | Center for Discovery and Innovation, CUNY (2024)
+	* Engineered and aligned dual-galvo confocal optical paths integrated with an atomic force microscope (AFM) for nanoscale electromagnetic sensing.
 
 ## Research & Technical Publications
 
@@ -30,6 +37,6 @@ I am a physicist focused on quantum communication, quantum sensing, and quantum 
 
 ## Technical Toolkit
 
-*   **Languages:** Python, LaTeX 
-*   **Machine Learning:** XGBoost (BDT), TensorFlow, PyTorch, Scikit-Learn, ONNX Runtime
-*   **Physics Frameworks:** CERN ROOT 
+*   **Languages:** Languages: Python, C++, LaTeX, Mathematica 
+*   **Machine Learning & Physics Frameworks:** XGBoost (BDT), TensorFlow, PyTorch, Scikit-Learn, ONNX Runtime, CERN ROOT
+*   **Experimental & Hardware Systems:** 2D Mechanical Exfoliation, Cleanroom Nanofabrication, Closed-Cycle Cryostats, GHz Microwave Instrumentation, Confocal Microscopy, Atomic Force Microscopy 
