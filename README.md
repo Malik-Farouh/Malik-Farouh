@@ -4,9 +4,9 @@ I am an experimental quantum physicist focused on building practical quantum dev
 
 # Experimental Quantum Research
 
-*   ** Quantum Transduction & 2D Materials | CUNY Advanced Science Research Center (2026 – Present)
+*   **[Quantum Transduction & 2D Materials | CUNY Advanced Science Research Center (2026 – Present)]
 	* Fabricate monolayer WSe₂ devices via mechanical exfoliation and probe GHz microwave modulation of exciton transport down to 13 K using time-resolved photoluminescence.
-*   ** NV-Center Quantum Sensing | Center for Discovery and Innovation, CUNY (2024)
+*   **[NV-Center Quantum Sensing | Center for Discovery and Innovation, CUNY (2024)]
 	* Engineered and aligned dual-galvo confocal optical paths integrated with an atomic force microscope (AFM) for nanoscale electromagnetic sensing.
 
 ## Research & Technical Publications
